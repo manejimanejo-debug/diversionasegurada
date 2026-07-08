@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C1RCO | Marketing que Hace Crecer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#090510;color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:
+radial-gradient(circle at 20% 20%,rgba(153,51,255,.18),transparent 35%),
+radial-gradient(circle at 80% 10%,rgba(0,225,255,.15),transparent 30%),
+radial-gradient(circle at 50% 100%,rgba(255,0,153,.12),transparent 35%);
+filter:blur(40px);z-index:-2}
+.grid{position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:40px 40px;z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{font-size:34px;font-weight:800;color:#fff}.logo span{color:#00e5ff}
+a{text-decoration:none}
+.btn{padding:15px 30px;border-radius:50px;background:linear-gradient(135deg,#8a2be2,#00e5ff);color:#fff;font-weight:700;box-shadow:0 0 25px rgba(0,229,255,.35)}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:80px 8%;gap:60px}
+.tag{display:inline-block;padding:8px 18px;border:1px solid #00e5ff;border-radius:50px;color:#00e5ff}
+h1{font-size:68px;line-height:1}
+h1 span{color:#ff3cac}
+p{margin:30px 0;color:#c9c9d4;line-height:1.8;font-size:18px}
+.ctas{display:flex;gap:18px}
+.mock{
+height:560px;border-radius:30px;
+background:linear-gradient(145deg,#1b0d2f,#08141d);
+border:2px solid rgba(0,229,255,.25);
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+box-shadow:0 0 60px rgba(138,43,226,.35)}
+.mock .emoji{font-size:120px}
+.mock h2{font-size:44px;margin-top:20px}
+section{padding:0 8% 90px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:#120d1d;border:1px solid rgba(255,255,255,.08);padding:28px;border-radius:24px;transition:.25s}
+.card:hover{transform:translateY(-8px);border-color:#00e5ff;box-shadow:0 0 25px rgba(0,229,255,.2)}
+.card h3{color:#00e5ff;margin-bottom:10px}
+footer{text-align:center;padding:35px;color:#888;border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+h1{font-size:48px}
+.mock{height:360px}
+}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<header>
+<div class="logo">C<span>1</span>RCO</div>
+<a class="btn" href="#">AGENDAR LLAMADA</a>
+</header>
+
+<section class="hero">
+<div>
+<div class="tag">🎪 Marketing creativo con resultados</div>
+<h1>NO HACEMOS <span>MAGIA</span>.<br>HACEMOS CRECER NEGOCIOS.</h1>
+<p>Campañas en Meta, Google y TikTok, automatizaciones, embudos de venta, branding y escalabilidad para negocios que quieren destacar.</p>
+<div class="ctas">
+<a class="btn" href="#">QUIERO ESCALAR</a>
+<a class="btn" style="background:transparent;border:1px solid #00e5ff" href="#">VER CASOS</a>
+</div>
+</div>
+
+<div class="mock">
+<div class="emoji">🤡</div>
+<h2>C1RCO</h2>
+<p style="margin:15px 40px;text-align:center">Creatividad + Estrategia + Resultados</p>
+</div>
+</section>
+
+<section>
+<div class="cards">
+<div class="card"><h3>🎯 Publicidad</h3><p>Campañas optimizadas para generar clientes reales.</p></div>
+<div class="card"><h3>🚀 Escalado</h3><p>Embudos, automatizaciones y seguimiento inteligente.</p></div>
+<div class="card"><h3>📈 Branding</h3><p>Diseños que destacan y venden.</p></div>
+<div class="card"><h3>📊 Analítica</h3><p>Medimos todo para mejorar cada campaña.</p></div>
+</div>
+</section>
+
+<footer>© 2026 C1RCO · Marketing que convierte.</footer>
+</body>
+</html>
